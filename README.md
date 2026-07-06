@@ -8,7 +8,10 @@ gravitational + Doppler shifts, and a fully lensed composite render
 
 Built on `numpy`, `scipy` (DOP853 via `solve_ivp`), `matplotlib`, `pandas`.
 
-![composite](output/composite.png)
+![composite](figures/composite.png)
+
+More gallery figures (all reproducible, see below) live in `figures/`;
+freshly generated outputs land in `output/` (gitignored).
 
 ## Units and conventions
 
