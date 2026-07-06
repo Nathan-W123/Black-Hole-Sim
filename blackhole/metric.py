@@ -90,7 +90,8 @@ def circular_orbit_radii(L):
     """
     L = float(L)
     disc = L**2 - 12.0 * M**2
-    if disc < 0:
+    if disc < -1e-9:
         raise ValueError(f"no circular orbits for L = {L} < sqrt(12) M")
+    disc = max(disc, 0.0)  # clamp float noise at the marginal case L = sqrt(12)
     root = L * np.sqrt(disc)
     return (L**2 - root) / (2.0 * M), (L**2 + root) / (2.0 * M)
