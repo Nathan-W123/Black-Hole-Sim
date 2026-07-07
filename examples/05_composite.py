@@ -74,7 +74,7 @@ def main(draft=False, retone=False):
     name = "composite_draft.png" if draft else "composite.png"
     p = render.composite_figure(
         OUT / name, img, disk, starfield=stars,
-        t_scale_kelvin=16000.0, exposure=0.9,
+        t_scale_kelvin=16000.0, exposure=2.0,
         title="Schwarzschild black hole with Novikov–Thorne disk "
               "— camera 45M out, 80\N{DEGREE SIGN} inclination")
     print(f"wrote {p}")

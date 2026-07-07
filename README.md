@@ -10,8 +10,20 @@ Built on `numpy`, `scipy` (DOP853 via `solve_ivp`), `matplotlib`, `pandas`.
 
 ![composite](figures/composite.png)
 
+*The flagship render: the disk's near side crosses in front of the shadow;
+the far side appears twice — arched above the shadow and mirrored below it
+(light bent over and under the hole); the thin photon ring hugs the shadow
+edge; the starfield is lensed into circular arcs. The approaching (left)
+limb is Doppler-boosted blue-white; the receding limb is dimmed and
+reddened.*
+
 More gallery figures (all reproducible, see below) live in `figures/`;
 freshly generated outputs land in `output/` (gitignored).
+
+| | |
+|---|---|
+| ![shadow](figures/shadow.png) | ![orbits](figures/orbits_3d.png) |
+| ![montage](figures/inclination_montage.png) | ![deflection](figures/deflection.png) |
 
 ## Units and conventions
 

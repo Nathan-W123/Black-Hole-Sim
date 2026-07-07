@@ -198,7 +198,7 @@ def composite_rgb(image, disk, t_scale_kelvin=8000.0, exposure=2.2,
         flux = (g * T_emit) ** 4              # ~ g^4 * emitted bolometric
         scale = np.percentile(flux, 99.5)
         v = exposure * flux / max(scale, 1e-30)
-        v = (v / (1.0 + v)) ** (1.0 / 1.9)    # Reinhard + display gamma
+        v = (v / (1.0 + v)) ** (1.0 / 1.4)    # Reinhard + mild display gamma
         color = blackbody_rgb(g * T_emit * t_scale_kelvin / disk.t_star)
         rgb[hit] = color * v[:, None]
     return np.clip(rgb, 0.0, 1.0)
